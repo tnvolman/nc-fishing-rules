@@ -1,6 +1,6 @@
 # NC Fishing Rules — Cursor / Agent Plugin (v0.1)
 
-North Carolina inland fishing **size and creel limits** from hand-built JSON citing the [NC Wildlife Resources Commission](https://www.ncwildlife.gov/) 2025–26 regulations digest and trout sign gallery. **NC only.**
+North Carolina inland fishing **size and creel limits** from hand-built JSON citing the [NC Wildlife Resources Commission](https://www.ncwildlife.gov/) **2026–27** regulations digest ([PDF](https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf), effective Aug 1, 2026 – Jul 31, 2027). **NC only.**
 
 > **Not legal advice.** Limits can change by proclamation. Every tool response includes: *As of &lt;date&gt;. Verify with NC Wildlife Resources Commission before fishing.*
 

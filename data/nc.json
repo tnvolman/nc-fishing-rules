@@ -1,23 +1,75 @@
 {
-  "bundle_as_of": "2025-10-23",
-  "season": "2025-2026",
+  "bundle_as_of": "2026-10-23",
+  "season": "2026-2027",
+  "digest_effective": "2026-08-01 through 2027-07-31",
   "state": "NC",
+  "mandatory_harvest_reporting": {
+    "applies_to": [
+      "red drum",
+      "flounder",
+      "spotted seatrout (speckled trout)",
+      "striped bass",
+      "weakfish (gray trout)"
+    ],
+    "requirement": "State law requires reporting recreational harvests of these species from inland or joint fishing waters adjacent to coastal fishing waters.",
+    "report_url": "https://www.deq.nc.gov/report-my-fish",
+    "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+    "source_section": "General Information — Mandatory Reporting, p. 22; What's New — Inland Fishing, p. 6",
+    "as_of": "2026-10-23",
+    "season": "2026-2027",
+    "changed_in_digest_red": true
+  },
+  "rule_changes_from_2025_26": [
+    {
+      "topic": "Mandatory harvest reporting",
+      "summary": "New reporting requirement for red drum, flounder, spotted seatrout, striped bass, and weakfish harvested in qualifying inland/joint waters.",
+      "source_section": "What's New p. 6; General Information p. 22"
+    },
+    {
+      "topic": "Striped bass — inland impoundments (default)",
+      "summary": "20-inch minimum size limit (was no minimum with only two fish over 22 inches on many impoundments).",
+      "source_section": "Warmwater Game Fish p. 30"
+    },
+    {
+      "topic": "Spotted seatrout — inland/joint",
+      "summary": "Daily limit 3 (was 4); no fish 20–26 inches; only one fish greater than 26 inches.",
+      "source_section": "Warmwater Game Fish p. 31"
+    },
+    {
+      "topic": "Flounder — inland/joint",
+      "summary": "15-inch minimum; 1 fish per day Sept. 1–Sept. 14 (limits now listed in digest).",
+      "source_section": "Warmwater Game Fish p. 31"
+    },
+    {
+      "topic": "Central-Southern striped bass management",
+      "summary": "Management areas redrawn; many inland/joint coastal river reaches now prohibit striped bass possession; Neuse upstream of Cooper Point line has April 1–30 season with 22–27 inch slot.",
+      "source_section": "Warmwater Game Fish p. 30"
+    }
+  ],
   "sources": [
     {
       "id": "ncwrc-regulations-hub",
       "title": "Fishing, Hunting & Trapping Regulations",
       "url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "section": "2025–26 NC Inland Fishing, Hunting & Trapping Regulations Digest (warmwater game fish, pp. 31–35)",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "section": "2026–27 NC Inland Fishing, Hunting & Trapping Regulations Digest (effective Aug 1, 2026)",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
-      "id": "ncwrc-trout-sign-gallery",
-      "title": "Public Mountain Trout Waters Trout Sign Gallery",
-      "url": "https://www.ncwildlife.gov/trout-sign-gallerypdf/download?attachment=",
-      "section": "Mountain trout water classifications (Hatchery Supported, Delayed Harvest, Wild, Catch and Release, Special Regulation)",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "id": "digest-2026-27-pdf",
+      "title": "2026–27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (PDF)",
+      "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "section": "Warmwater game fish pp. 28–31; mountain trout p. 32; nongame fish p. 41",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
+    },
+    {
+      "id": "digest-2026-27-flipbook",
+      "title": "2026–27 Regulations Digest (flipbook)",
+      "url": "https://online.flippingbook.com/view/424369678",
+      "section": "Interactive digest mirror of 26NCAB_LR2",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     }
   ],
   "species": [
@@ -27,11 +79,11 @@
       "scope": "statewide_default",
       "size_limit": "14-inch minimum; up to 2 fish may be less than 14 inches",
       "creel_limit": "5 per day, including no more than 2 less than 14 inches",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Largemouth Bass (statewide default), p. 31",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Largemouth Bass (statewide default), p. 28",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "smallmouth_bass",
@@ -39,11 +91,11 @@
       "scope": "statewide_default",
       "size_limit": "14-inch minimum; up to 2 fish may be less than 14 inches",
       "creel_limit": "5 per day, including no more than 2 less than 14 inches",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Smallmouth Bass (statewide default), p. 31",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Smallmouth Bass (statewide default), p. 29",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "alabama_spotted_bass",
@@ -51,11 +103,23 @@
       "scope": "statewide_default",
       "size_limit": "No minimum size limit (statewide default)",
       "creel_limit": "No daily creel limit (statewide default)",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Alabama Bass and Spotted Bass (statewide default), p. 31",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Alabama Bass and Spotted Bass (statewide default), p. 29",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
+    },
+    {
+      "id": "bartrams_bass",
+      "common_name": "Bartram's Bass",
+      "scope": "statewide",
+      "size_limit": "14-inch minimum; up to 2 fish may be less than 14 inches",
+      "creel_limit": "5 per day, including no more than 2 less than 14 inches",
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Bartram's Bass, p. 29",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "crappie",
@@ -63,11 +127,11 @@
       "scope": "statewide_default",
       "size_limit": "No minimum size limit",
       "creel_limit": "No daily creel limit",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Crappie (statewide default), p. 31",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Crappie (statewide default), p. 29",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "sunfish",
@@ -75,23 +139,25 @@
       "scope": "statewide_default",
       "size_limit": "No minimum size limit",
       "creel_limit": "No daily creel limit",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Sunfish (statewide default), p. 32",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Sunfish (statewide default), p. 30",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "striped_bass_inland_impoundment",
       "common_name": "Striped Bass and Bodie Bass (hybrid) — inland impoundments",
       "scope": "inland_impoundments_default",
-      "size_limit": "No minimum size limit; only 2 fish may be greater than 22 inches",
+      "size_limit": "20-inch minimum",
       "creel_limit": "4 in combination per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 32",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "harvest_reporting": "Mandatory harvest reporting may apply in inland/joint waters adjacent to coastal waters — https://www.deq.nc.gov/report-my-fish",
+      "changed_from_prior_season": "2025–26 default was no minimum size (only two fish over 22 inches); 2026–27 adds 20-inch minimum.",
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 30",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "rock_bass",
@@ -99,11 +165,11 @@
       "scope": "statewide_default",
       "size_limit": "No minimum size limit (most waters); 8-inch minimum east of I-77",
       "creel_limit": "No daily creel limit (most waters); 2 in combination east of I-77",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Rock Bass and Roanoke Bass, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Rock Bass and Roanoke Bass, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "white_bass",
@@ -111,11 +177,11 @@
       "scope": "inland_and_joint",
       "size_limit": "14-inch minimum",
       "creel_limit": "10 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — White Bass, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — White Bass, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "white_perch",
@@ -123,11 +189,11 @@
       "scope": "inland_and_joint_default",
       "size_limit": "No minimum size limit",
       "creel_limit": "No daily creel limit",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — White Perch (default), p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — White Perch (default), p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "shad",
@@ -135,11 +201,11 @@
       "scope": "inland_and_joint_default",
       "size_limit": "No minimum size limit",
       "creel_limit": "10 in combination per day, including no more than 1 American shad",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Shad (default), p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Shad (default), p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "walleye",
@@ -147,11 +213,11 @@
       "scope": "statewide_default",
       "size_limit": "No minimum size limit",
       "creel_limit": "8 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Walleye (statewide default), p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Walleye (statewide default), p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "muskellunge",
@@ -159,11 +225,11 @@
       "scope": "statewide",
       "size_limit": "42-inch minimum",
       "creel_limit": "1 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Muskellunge, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Muskellunge, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "sauger",
@@ -171,11 +237,11 @@
       "scope": "statewide",
       "size_limit": "15-inch minimum",
       "creel_limit": "8 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Sauger, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Sauger, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "kokanee_salmon",
@@ -183,23 +249,37 @@
       "scope": "statewide",
       "size_limit": "No minimum size limit",
       "creel_limit": "4 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Kokanee Salmon, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Kokanee Salmon, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "bullheads",
-      "common_name": "Bullheads (catfish species listed in digest)",
+      "common_name": "Bullheads (black, brown, flat, snail, yellow, and white catfish)",
       "scope": "inland_and_joint",
       "size_limit": "No minimum size limit",
       "creel_limit": "10 in combination per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Bullheads, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Bullheads, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
+    },
+    {
+      "id": "flounder",
+      "common_name": "Flounder (inland and joint waters)",
+      "scope": "inland_and_joint",
+      "size_limit": "15-inch minimum",
+      "creel_limit": "1 per day (Sept. 1 – Sept. 14 only)",
+      "harvest_reporting": "Mandatory harvest reporting may apply — https://www.deq.nc.gov/report-my-fish",
+      "changed_from_prior_season": "2025–26 digest referred anglers to ncwildlife.gov; 2026–27 lists 15-inch minimum and Sept. 1–14 season.",
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Flounder, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "red_drum",
@@ -207,23 +287,39 @@
       "scope": "inland_and_joint",
       "size_limit": "18-inch minimum; no fish may be greater than 27 inches",
       "creel_limit": "1 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Red Drum, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "harvest_reporting": "Mandatory harvest reporting may apply — https://www.deq.nc.gov/report-my-fish",
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Red Drum, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "spotted_sea_trout",
-      "common_name": "Spotted Sea Trout (inland and joint waters)",
+      "common_name": "Spotted Seatrout (inland and joint waters)",
       "scope": "inland_and_joint",
-      "size_limit": "14-inch minimum",
-      "creel_limit": "4 per day",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Warmwater Game Fish — Spotted Sea Trout, p. 33",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "size_limit": "14-inch minimum; no fish may be between 20 and 26 inches",
+      "creel_limit": "3 per day, including only 1 greater than 26 inches",
+      "harvest_reporting": "Mandatory harvest reporting may apply — https://www.deq.nc.gov/report-my-fish",
+      "changed_from_prior_season": "2025–26 table listed 14-inch minimum and 4 per day without slot; 2026–27 adds 20–26 inch slot and 3-fish limit.",
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Warmwater Game Fish — Spotted Seatrout, p. 31",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
+    },
+    {
+      "id": "weakfish",
+      "common_name": "Weakfish (gray trout)",
+      "scope": "inland_and_joint",
+      "size_limit": "12-inch minimum",
+      "creel_limit": "1 per day",
+      "harvest_reporting": "Mandatory harvest reporting may apply — https://www.deq.nc.gov/report-my-fish",
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Nongame Fish — Weakfish (gray trout), p. 41",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "mullet",
@@ -231,11 +327,11 @@
       "scope": "inland_and_joint",
       "size_limit": "No minimum size limit",
       "creel_limit": "100 in combination per person per day; maximum 400 in combination per boat",
-      "source_id": "ncwrc-regulations-hub",
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-      "source_section": "Nongame fish — Mullet, p. 42",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "source_id": "digest-2026-27-pdf",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Nongame Fish — Mullet, p. 41",
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     }
   ],
   "waterbodies": [
@@ -249,25 +345,26 @@
           "species_id": "crappie",
           "size_limit": "8-inch minimum",
           "creel_limit": "20 in combination per day",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Crappie (B. Everett Jordan Reservoir and tributaries), p. 31",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Crappie (B. Everett Jordan Reservoir and tributaries), p. 29",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         },
         {
           "species_id": "striped_bass_inland_impoundment",
-          "size_limit": "No minimum size limit; only 2 fish may be greater than 22 inches",
+          "size_limit": "20-inch minimum",
           "creel_limit": "4 in combination per day",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 32",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "harvest_reporting": "https://www.deq.nc.gov/report-my-fish",
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 30",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         }
       ],
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
       "source_section": "Public impoundment — B. Everett Jordan Reservoir",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "falls_lake",
@@ -280,52 +377,55 @@
           "size_limit": "8-inch minimum",
           "creel_limit": "20 in combination per day",
           "notes": "Applies to Falls Lake and tributaries per crappie special-waters list.",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Crappie (Neuse River downstream of Falls Lake Dam listed with 8-inch / 20 fish waters), p. 31",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Crappie (special waters list includes Neuse below Falls Lake Dam), p. 29",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         },
         {
           "species_id": "striped_bass_inland_impoundment",
-          "size_limit": "No minimum size limit; only 2 fish may be greater than 22 inches",
+          "size_limit": "20-inch minimum",
           "creel_limit": "4 in combination per day",
           "notes": "Falls Lake impoundment (above dam) follows inland impoundment striped bass rules.",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 32",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "harvest_reporting": "https://www.deq.nc.gov/report-my-fish",
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 30",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         }
       ],
       "related_waters": [
         {
-          "name": "Neuse River downstream of Falls Lake Dam",
+          "name": "Neuse River downstream of Falls Lake Dam (upstream of Cooper Point–Fisher Landing line)",
           "rules": [
             {
               "species_id": "sunfish",
               "size_limit": "No minimum size limit",
               "creel_limit": "30 in combination per day, including no more than 12 redbreast sunfish",
-              "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-              "source_section": "Warmwater Game Fish — Sunfish (Neuse River downstream of Falls Lake Dam), p. 32",
-              "as_of": "2025-10-23",
-              "season": "2025-2026"
+              "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+              "source_section": "Warmwater Game Fish — Sunfish (Neuse River downstream of Falls Lake Dam), p. 30",
+              "as_of": "2026-10-23",
+              "season": "2026-2027"
             },
             {
               "species_id": "striped_bass_inland_impoundment",
-              "common_name_override": "Striped Bass — Central-Southern Management Area (inland)",
-              "size_limit": "18-inch minimum",
-              "creel_limit": "3 in combination per day",
-              "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-              "source_section": "Warmwater Game Fish — Central-Southern Striped Bass Management Area (Neuse from Falls Lake Dam to Pitchkettle Creek), p. 32",
-              "as_of": "2025-10-23",
-              "season": "2025-2026"
+              "common_name_override": "Striped Bass — Central-Southern Management Area (inland/joint, Neuse upstream line)",
+              "size_limit": "18-inch minimum; no fish possessed may be between 22 and 27 inches",
+              "creel_limit": "1 in combination per day (April 1 – April 30) unless changed by proclamation",
+              "harvest_reporting": "https://www.deq.nc.gov/report-my-fish",
+              "changed_from_prior_season": "2025–26: 18-inch minimum, 3 fish daily year-round to Pitchkettle Creek; 2026–27 uses GIS upstream boundary and April season with slot.",
+              "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+              "source_section": "Warmwater Game Fish — Central-Southern Striped Bass Management Area (Neuse upstream of Cooper Point line), p. 30",
+              "as_of": "2026-10-23",
+              "season": "2026-2027"
             }
           ]
         }
       ],
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
       "source_section": "Falls Lake / Neuse River tailrace regulations",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "lake_norman",
@@ -337,25 +437,26 @@
           "species_id": "crappie",
           "size_limit": "8-inch minimum",
           "creel_limit": "20 in combination per day",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Crappie (Lake Norman and tributaries), p. 31",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Crappie (Lake Norman and tributaries), p. 29",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         },
         {
           "species_id": "striped_bass_inland_impoundment",
-          "size_limit": "No minimum size limit; only 2 fish may be greater than 22 inches",
+          "size_limit": "20-inch minimum",
           "creel_limit": "4 in combination per day",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 32",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "harvest_reporting": "https://www.deq.nc.gov/report-my-fish",
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Striped/Bodie Bass inland impoundments (default), p. 30",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         }
       ],
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
       "source_section": "Lake Norman",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "shearon_harris",
@@ -366,17 +467,17 @@
         {
           "species_id": "crappie",
           "size_limit": "8-inch minimum",
-          "creel_limit": "20 per day",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Crappie (Shearon Harris Reservoir), p. 31; What's New 2025–26",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "creel_limit": "20 in combination per day",
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Crappie (Shearon Harris Reservoir), p. 29",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         }
       ],
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
       "source_section": "Shearon Harris Reservoir",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "kerr_lake",
@@ -387,16 +488,16 @@
           "species_id": "crappie",
           "size_limit": "9-inch minimum",
           "creel_limit": "25 in combination per day",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Crappie (John H. Kerr Reservoir), p. 31",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Crappie (John H. Kerr Reservoir), p. 29",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         }
       ],
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
       "source_section": "John H. Kerr Reservoir",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     },
     {
       "id": "haw_below_jordan",
@@ -407,16 +508,16 @@
           "species_id": "sunfish",
           "size_limit": "No minimum size limit",
           "creel_limit": "30 in combination per day, including no more than 12 redbreast sunfish",
-          "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
-          "source_section": "Warmwater Game Fish — Sunfish (Haw River downstream of Jordan Lake Dam), p. 32",
-          "as_of": "2025-10-23",
-          "season": "2025-2026"
+          "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+          "source_section": "Warmwater Game Fish — Sunfish (Haw River downstream of Jordan Lake Dam), p. 30",
+          "as_of": "2026-10-23",
+          "season": "2026-2027"
         }
       ],
-      "source_url": "https://www.ncwildlife.gov/hunting/fishing-hunting-trapping-regulations",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
       "source_section": "Haw River below Jordan Dam",
-      "as_of": "2025-10-23",
-      "season": "2025-2026"
+      "as_of": "2026-10-23",
+      "season": "2026-2027"
     }
   ],
   "trout_water_categories": [
@@ -426,23 +527,23 @@
       "size_limit": "No minimum size limit",
       "creel_limit": "7 trout per day",
       "gear": "No bait restrictions (unless posted otherwise on special waters)",
-      "season": "Aug 1, 2025 – Feb 28, 2026; closed Mar 1 – Apr 3, 2026; open 7:00 a.m. Apr 4, 2026 – Jul 31, 2026",
-      "source_url": "https://www.ncwildlife.gov/trout-sign-gallerypdf/download?attachment=",
-      "source_section": "Hatchery Supported Trout Waters",
-      "as_of": "2025-10-23",
-      "season_label": "2025-2026"
+      "season": "Aug 1, 2026 – Feb 28, 2027; closed Mar 1 – Apr 2, 2027; open 7:00 a.m. Apr 3, 2027 – Jul 31, 2027",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Mountain Trout — Hatchery Supported Trout Waters, p. 32",
+      "as_of": "2026-10-23",
+      "season_label": "2026-2027"
     },
     {
       "id": "delayed_harvest",
       "name": "Delayed Harvest Trout Waters",
       "size_limit": "No minimum size limit during harvest periods",
-      "creel_limit": "No trout may be harvested or possessed Oct 1, 2025 – Jun 5, 2026; Hatchery Supported limits apply on Jun 6, 2026",
-      "gear": "Oct 1, 2025 – Jun 5, 2026: artificial lures with one single hook only; no natural bait",
-      "season": "Oct 1, 2025 – Jun 5, 2026 catch-and-release; Jun 6, 2026 youth under 16 (6 a.m.–noon) then all anglers (noon+) under Hatchery Supported rules",
-      "source_url": "https://www.ncwildlife.gov/trout-sign-gallerypdf/download?attachment=",
-      "source_section": "Delayed Harvest Trout Waters",
-      "as_of": "2025-10-23",
-      "season_label": "2025-2026"
+      "creel_limit": "No trout may be harvested or possessed Oct 1, 2026 – Jun 4, 2027; Hatchery Supported limits apply Jun 5, 2027",
+      "gear": "Oct 1, 2026 – Jun 4, 2027: artificial lures with one single hook only; no natural bait",
+      "season": "Oct 1, 2026 – Jun 4, 2027 catch-and-release; Jun 5, 2027 youth under 16 (6 a.m.–noon) then all anglers (noon+) under Hatchery Supported rules",
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Mountain Trout — Delayed Harvest Trout Waters, p. 32",
+      "as_of": "2026-10-23",
+      "season_label": "2026-2027"
     },
     {
       "id": "wild_trout",
@@ -451,10 +552,10 @@
       "creel_limit": "4 trout per day",
       "gear": "Artificial lures with one single hook only; no natural bait in possession",
       "season": "Open year-round",
-      "source_url": "https://www.ncwildlife.gov/trout-sign-gallerypdf/download?attachment=",
-      "source_section": "Wild Trout Waters",
-      "as_of": "2025-10-23",
-      "season_label": "2025-2026"
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Mountain Trout — Wild Trout Waters, p. 32",
+      "as_of": "2026-10-23",
+      "season_label": "2026-2027"
     },
     {
       "id": "catch_and_release",
@@ -463,10 +564,10 @@
       "creel_limit": "No trout may be harvested or possessed",
       "gear": "Artificial flies and lures with one single hook only; no natural bait in possession",
       "season": "Open year-round",
-      "source_url": "https://www.ncwildlife.gov/trout-sign-gallerypdf/download?attachment=",
-      "source_section": "Catch and Release/Artificial Flies and Lures Only Trout Waters",
-      "as_of": "2025-10-23",
-      "season_label": "2025-2026"
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Mountain Trout — Catch and Release/Artificial Flies and Lures Only, p. 32",
+      "as_of": "2026-10-23",
+      "season_label": "2026-2027"
     },
     {
       "id": "special_regulation_trout",
@@ -476,16 +577,15 @@
       "gear": "Site-specific (see on-site signs and digest)",
       "season": "Varies by water",
       "notes": "Example in digest: Catawba River from Muddy Creek to Morganton intake — 14-inch minimum, 2 trout/day.",
-      "source_url": "https://www.ncwildlife.gov/trout-sign-gallerypdf/download?attachment=",
-      "source_section": "Special Regulation Trout Waters",
-      "as_of": "2025-10-23",
-      "season_label": "2025-2026"
+      "source_url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2.pdf",
+      "source_section": "Mountain Trout — Special Regulation Trout Waters, p. 32",
+      "as_of": "2026-10-23",
+      "season_label": "2026-2027"
     }
   ],
   "gaps_todo": [
-    "Flounder in inland/joint waters: digest directs anglers to ncwildlife.gov for season, size, and creel limits — not encoded here.",
-    "Coastal/joint-water striped bass rules established by NC Division of Marine Fisheries are not included unless separately verified on ncwildlife.gov or a DMF proclamation.",
-    "Spotted sea trout: confirm whether any post-digest emergency rule change applies before the 2026–27 season.",
+    "Central-Southern Striped Bass Management Area: full GIS boundary lines and proclamation changes are not modeled per reach in v0.1.",
+    "Coastal-water striped bass rules established by NC Division of Marine Fisheries are not included unless separately verified.",
     "Per-stream trout classifications (county lists) are not mapped in v0.1 — only category-level rules.",
     "Waterbody name matching by lat/lon is not implemented.",
     "emergency_rules(state) tool from the connector plan is deferred to a later version."

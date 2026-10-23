@@ -64,6 +64,13 @@ function testLookups() {
   const sources = listSources();
   assert(sources.sources.length >= 2, 'sources() lists ncwildlife URLs');
   assert(sources.disclaimer.includes('Verify with NC Wildlife'), 'sources disclaimer');
+  assert(sources.mandatory_harvest_reporting?.report_url?.includes('report-my-fish'), 'mandatory harvest reporting');
+
+  const striper = speciesLimits('striped bass');
+  assert(striper.size_limit.includes('20-inch'), 'striped bass inland 20-inch minimum 2026-27');
+
+  const trout = speciesLimits('spotted seatrout');
+  assert(trout.creel_limit.includes('3'), 'spotted seatrout 3-fish limit 2026-27');
 
   assert(findWaterbody('jordan')?.id === 'jordan_lake', 'alias jordan -> jordan_lake');
 }

@@ -1,6 +1,6 @@
 ---
 name: nc-fishing-rules
-description: Look up North Carolina inland fishing size and creel limits by waterbody or species using the bundled NC Wildlife Resources Commission data (v0.1, NC only). Use when the user asks about NC fishing regulations, Jordan Lake, Falls Lake, Lake Norman, trout water categories, or statewide species limits.
+description: Look up North Carolina inland fishing size and creel limits by waterbody or species using the bundled 2026–27 NC Wildlife Resources Commission digest data (v0.1, NC only). Use when the user asks about NC fishing regulations, Jordan Lake, Falls Lake, Lake Norman, trout water categories, mandatory harvest reporting, or statewide species limits.
 ---
 
 # NC Fishing Rules (v0.1)
@@ -22,6 +22,8 @@ Every answer shown to the user **must** include the disclaimer returned by the t
 > As of \<date\>. Verify with NC Wildlife Resources Commission before fishing.
 
 Do not invent limits. If a water or species is missing, say so and suggest `sources()` for gaps.
+
+Harvest reporting: for red drum, flounder, spotted seatrout, striped bass, and weakfish in qualifying inland/joint waters, mention mandatory reporting at https://www.deq.nc.gov/report-my-fish when relevant.
 
 ## Coverage (v0.1)
 
