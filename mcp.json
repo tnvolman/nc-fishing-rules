@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nc-fishing-rules": {
+      "command": "node",
+      "args": ["mcp/server.js"]
+    }
+  }
+}

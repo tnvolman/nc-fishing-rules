@@ -1,0 +1,12 @@
+{
+  "name": "nc-fishing-rules",
+  "version": "0.1.0",
+  "description": "North Carolina inland fishing size and creel limits by waterbody and species, sourced from NC Wildlife Resources Commission publications.",
+  "author": {
+    "name": "NC Fishing Rules Plugin"
+  },
+  "license": "MIT",
+  "keywords": ["fishing", "north-carolina", "ncwildlife", "regulations", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
