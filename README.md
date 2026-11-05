@@ -16,6 +16,7 @@ skills/nc-fishing-rules/SKILL.md
 scripts/prove.js     # Tests
 PRIVACY.md
 README.md
+LICENSE
 ```
 
 ## MCP tools
@@ -43,4 +44,6 @@ Add this folder as a plugin (or symlink). The plugin loads `mcp.json` and the `n
 
 ## License
 
-MIT
+[MIT](LICENSE)
+
+Built by Michael McClanahan (@tnvolman)
